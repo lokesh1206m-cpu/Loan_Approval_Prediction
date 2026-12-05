@@ -1,0 +1,1 @@
+venv/\n.venv/\n__pycache__/\n*.py[cod]\nmodels/*.joblib\n.ipynb_checkpoints/\n.DS_Store\n
